@@ -13,7 +13,7 @@ Features:
     - Randomly generated fireworks
     - Cross-platform terminal screen clearing
 
-Author: [Your Name]
+Author: Akinmuboni Oluwadunsin
 Year: 2027
 
 =========================================================
@@ -138,9 +138,9 @@ def welcome_message():
     message = """
 ╔══════════════════════════════════════╗
 ║                                      ║
-║          WELCOME TO 2027!!!          ║
+║            HAPPY NEW YEAR!           ║
 ║                                      ║
-║         HAPPY NEW YEAR!              ║
+║          WELCOME TO 2027!!!          ║
 ║                                      ║
 ╚══════════════════════════════════════╝
 """
